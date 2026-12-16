@@ -1,0 +1,30 @@
+{
+  "participantes": 6,
+  "pratos": [
+    {
+      "nome": "Feijoada leve coletiva",
+      "responsavel": "Dona Cida (fictícia)",
+      "porcoes_base": 6,
+      "tempo_min": 90,
+      "custo_base": 72.0,
+      "ingredientes": {
+        "feijão preto (g)": 600,
+        "couve (maço)": 2,
+        "laranja (un)": 6
+      }
+    }
+  ],
+  "trocas": [
+    {
+      "pessoa": "A (fictícia)",
+      "oferece": "couve",
+      "procura": "laranja"
+    },
+    {
+      "pessoa": "B (fictícia)",
+      "oferece": "laranja",
+      "procura": "couve"
+    }
+  ],
+  "restricoes": {}
+}
